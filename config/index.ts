@@ -23,7 +23,7 @@ export const siteConfig: Metadata = {
     "zod",
     "sql",
     "postgresql",
-    "aiven",
+    "neon",
     "lucide-react",
     "next-themes",
     "clerk-themes",

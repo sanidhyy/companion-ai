@@ -4,7 +4,7 @@ generator client {
 }
 
 datasource db {
-  provider     = "mysql"
+  provider     = "postgresql"
   relationMode = "prisma"
 }
 
@@ -33,7 +33,6 @@ model Companion {
   messages Message[]
 
   @@index([categoryId])
-  @@fulltext([name])
 }
 
 enum Role {

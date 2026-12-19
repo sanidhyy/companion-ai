@@ -4,7 +4,7 @@ export {};
 declare global {
   namespace NodeJS {
     interface ProcessEnv {
-      // aiven db url
+      // neon db url
       DATABASE_URL: string;
 
       // cloudinary cloud name

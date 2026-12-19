@@ -18,9 +18,12 @@ const HomePage = async ({ searchParams }: HomePageProps) => {
     db.companion.findMany({
       where: {
         categoryId: categoryId,
-        name: {
-          search: name,
-        },
+        name: name
+          ? {
+              contains: name,
+              mode: "insensitive",
+          }
+          : undefined,
       },
       orderBy: {
         messages: {

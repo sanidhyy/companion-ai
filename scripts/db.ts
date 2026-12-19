@@ -1,5 +1,5 @@
 import "dotenv/config";
-import { PrismaMariaDb } from "@prisma/adapter-mariadb";
+import { PrismaPg } from "@prisma/adapter-pg";
 
 import { PrismaClient } from "../lib/generated/prisma/client";
 
@@ -10,6 +10,6 @@ export function createScriptDb() {
     throw new Error("DATABASE_URL is not set");
   }
 
-  const adapter = new PrismaMariaDb(connectionString);
+  const adapter = new PrismaPg({ connectionString });
   return new PrismaClient({ adapter });
 }

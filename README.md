@@ -151,8 +151,8 @@ NEXT_PUBLIC_CLERK_SIGN_UP_URL=/sign-up
 NEXT_PUBLIC_CLERK_AFTER_SIGN_IN_URL=/
 NEXT_PUBLIC_CLERK_AFTER_SIGN_UP_URL=/
 
-# aiven db url
-DATABASE_URL="mysql://<username>:<password>@<host>:<port>/companion-ai?ssl-mode=REQUIRED"
+# neon db url
+DATABASE_URL="postgresql://<username>:<password>@<host>:<port>/companion-ai?sslmode=require"
 
 # cloudinary cloud name
 NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME=xxxxxxxxxxxx
@@ -219,12 +219,12 @@ VERIFICATION_SECRET=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
   UPSTASH_REDIS_REST_TOKEN=your_upstash_redis_rest_token
   ```
 
-### 9. Aiven Database URL:
+### 9. Neon Database URL:
 
-If you don't have an Aiven account, sign up [here](https://aiven.io/). After creating an account, set up a MySQL database. In the Aiven dashboard, find your database connection details and construct the `DATABASE_URL` in the following format:
+If you don't have an Neon account, sign up [here](https://console.neon.tech). After creating an account, set up a PostgreSQL database. In the Neon Console, find your database connection details and construct the `DATABASE_URL` in the following format:
 
 ```env
-DATABASE_URL="mysql://<username>:<password>@<host>:<port>/companion-ai?ssl-mode=REQUIRED"
+DATABASE_URL="postgresql://<username>:<password>@<host>:<port>/companion-ai?sslmode=require"
 ```
 
 ### 10. Stripe API and Webhook Keys:
@@ -261,7 +261,7 @@ Set both `SEED_USER_ID` (Clerk user id) and `SEED_USER_NAME` in `.env` before ru
 
 ### 14. Verify Data in Database:
 
-Once the scripts complete, check your MySQL database to ensure that the category and companion data has been successfully seeded.
+Once the scripts complete, check your PostgreSQL database to ensure that the category and companion data has been successfully seeded.
 
 15. Now app is fully configured 👍 and you can start using this app using either one of `npm run dev` or `pnpm dev`.
 
@@ -287,7 +287,7 @@ If you run into issues during installation or setup:
 
 ## :gear: Tech Stack
 
-[![React JS](https://skillicons.dev/icons?i=react "React JS")](https://react.dev/ "React JS") [![Next JS](https://skillicons.dev/icons?i=next "Next JS")](https://nextjs.org/ "Next JS") [![Typescript](https://skillicons.dev/icons?i=ts "Typescript")](https://www.typescriptlang.org/ "Typescript") [![Tailwind CSS](https://skillicons.dev/icons?i=tailwind "Tailwind CSS")](https://tailwindcss.com/ "Tailwind CSS") [![Netlify](https://skillicons.dev/icons?i=netlify "Netlify")](https://netlify.app/ "Netlify") [![Prisma](https://skillicons.dev/icons?i=prisma "Prisma")](https://prisma.io/ "Prisma") [![MySQL](https://skillicons.dev/icons?i=mysql "MySQL")](https://mysql.com/ "MySQL")
+[![React JS](https://skillicons.dev/icons?i=react "React JS")](https://react.dev/ "React JS") [![Next JS](https://skillicons.dev/icons?i=next "Next JS")](https://nextjs.org/ "Next JS") [![Typescript](https://skillicons.dev/icons?i=ts "Typescript")](https://www.typescriptlang.org/ "Typescript") [![Tailwind CSS](https://skillicons.dev/icons?i=tailwind "Tailwind CSS")](https://tailwindcss.com/ "Tailwind CSS") [![Netlify](https://skillicons.dev/icons?i=netlify "Netlify")](https://netlify.app/ "Netlify") [![Prisma](https://skillicons.dev/icons?i=prisma "Prisma")](https://prisma.io/ "Prisma") [![PostgreSQL](https://skillicons.dev/icons?i=postgres "PostgreSQL")](https://postgresql.org "PostgreSQL")
 
 ## :wrench: Stats
 
