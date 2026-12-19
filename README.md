@@ -312,7 +312,7 @@ Useful resources and dependencies that are used in Companion.ai.
 - [@langchain/pinecone](https://www.npmjs.com/package/@langchain/pinecone): ^1.0.3
 - [@netlify/functions](https://www.npmjs.com/package/@netlify/functions): ^6.1.1
 - [@pinecone-database/pinecone](https://www.npmjs.com/package/@pinecone-database/pinecone): ^5.1.2
-- [@prisma/adapter-mariadb](https://www.npmjs.com/package/@prisma/adapter-mariadb): ^7.10.0
+- [@prisma/adapter-pg](https://www.npmjs.com/package/@prisma/adapter-pg): ^7.10.1
 - [@prisma/client](https://www.npmjs.com/package/@prisma/client): ^7.10.0
 - [@radix-ui/react-alert-dialog](https://www.npmjs.com/package/@radix-ui/react-alert-dialog): ^1.1.23
 - [@radix-ui/react-avatar](https://www.npmjs.com/package/@radix-ui/react-avatar): ^1.2.6
@@ -325,6 +325,7 @@ Useful resources and dependencies that are used in Companion.ai.
 - [@radix-ui/react-visually-hidden](https://www.npmjs.com/package/@radix-ui/react-visually-hidden): ^1.2.11
 - [@tailwindcss/postcss](https://www.npmjs.com/package/@tailwindcss/postcss): ^4.3.3
 - [@types/node](https://www.npmjs.com/package/@types/node): ^25.9.6
+- [@types/pg](https://www.npmjs.com/package/@types/pg): ^8.23.1
 - [@types/react](https://www.npmjs.com/package/@types/react): 19.3.0
 - [@types/react-dom](https://www.npmjs.com/package/@types/react-dom): 19.3.0
 - [@upstash/ratelimit](https://www.npmjs.com/package/@upstash/ratelimit): ^2.0.8
@@ -338,11 +339,11 @@ Useful resources and dependencies that are used in Companion.ai.
 - [eslint-config-next](https://www.npmjs.com/package/eslint-config-next): 16.4.6
 - [langchain](https://www.npmjs.com/package/langchain): ^1.5.11
 - [lucide-react](https://www.npmjs.com/package/lucide-react): ^1.44.0
-- [mariadb](https://www.npmjs.com/package/mariadb): ^3.5.4
 - [next](https://www.npmjs.com/package/next): 16.4.1
 - [next-cloudinary](https://www.npmjs.com/package/next-cloudinary): ^6.18.8
 - [next-themes](https://www.npmjs.com/package/next-themes): ^0.4.6
 - [openai](https://www.npmjs.com/package/openai): ^7.15.0
+- [pg](https://www.npmjs.com/package/pg): ^8.23.1
 - [postcss](https://www.npmjs.com/package/postcss): ^8.5.28
 - [prisma](https://www.npmjs.com/package/prisma): ^7.10.0
 - [query-string](https://www.npmjs.com/package/query-string): ^10.0.0
