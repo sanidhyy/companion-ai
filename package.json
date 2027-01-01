@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@ai-sdk/react": "^4.0.100",
-    "@clerk/nextjs": "^7.9.2",
+    "@clerk/nextjs": "^7.15.3",
     "@clerk/ui": "^1.32.3",
     "@hookform/resolvers": "^5.9.1",
     "@langchain/core": "^1.2.10",
